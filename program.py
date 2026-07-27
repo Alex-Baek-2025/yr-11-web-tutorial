@@ -1,12 +1,16 @@
 from bottle import route, run, template, view, static_file
 @route('/')
 def main():
-    return "Welcome"
+    return template('home')
 
 
 @route('/me')
 def index():
     return template('me')
+
+@route('/contact')
+def index():
+    return template('contact')
 
 @route('/static/<filename>')
 def server_static(filename):
