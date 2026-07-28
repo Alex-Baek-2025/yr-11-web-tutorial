@@ -12,6 +12,10 @@ def index():
 def index():
     return template('contact')
 
+@route('/about')
+def index():
+    return template('about')
+
 @route('/static/<filename>')
 def server_static(filename):
     return static_file(filename, root='./static')

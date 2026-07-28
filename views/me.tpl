@@ -1,13 +1,21 @@
-<!DOCTYPE html>
 <html>
+
 <head>
-<link href="/static/style.css" rel="stylesheet">
-    <h1>TITLE</h1>
+    <link href="/static/home.css" rel="stylesheet">
+    <h1>This is me</h1>
 </head>
 <body>
+
 <nav>
-<a href="/">home</a>
+    <a href="/">Homepage</a>
+    <a href="/me">me</a>
+    <a href="/about">about</a>
+    <a href="/contact">contact</a>
 </nav>
+
+<main>
 <p>This is me</p>
-</body>
+</main>
+
+</body> 
 </html>

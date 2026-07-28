@@ -4,9 +4,21 @@ h1 {
 }
 p {
   text-align: center;
-  color: aqua;
+  color: rgb(0, 0, 0);
 }
 nav {
-  background-color:cadetblue;
   text-decoration: none;
+}
+a {
+  text-decoration: none;
+  background-color:rgb(255, 250, 141);
+}
+a:hover{
+background-color: rgb(137, 202, 255);
+}
+
+body {
+  text-align: center;
+  background-image: linear-gradient(to  bottom, rgb(78, 215, 241), rgb(111, 230, 252), rgb(168, 241, 255), rgb(255, 250, 141));
+
 }
