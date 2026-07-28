@@ -2,7 +2,11 @@ h1 {
   color: aqua;
   background-color: black;
 }
-body {
+p {
   text-align: center;
   color: aqua;
+}
+nav {
+  background-color:cadetblue;
+  text-decoration: none;
 }
