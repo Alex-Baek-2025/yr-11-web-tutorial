@@ -5,7 +5,6 @@
     <h1>Homepage</h1>
 </head>
 <body>
-
 <nav>
     <a href="/">Homepage</a>
     <a href="/me">me</a>
@@ -14,7 +13,9 @@
 </nav>
 
 <main>
+
 <p>This is me</p>
+<img src="/static/me.png" alt="Alex">
 </main>
 
 </body> 
