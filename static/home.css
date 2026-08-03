@@ -3,9 +3,11 @@ h1 {
   color: aqua;
   background-color: black;
 }
-p {
+h2 {
+  font-size: 400%;
   text-align: center;
   color: rgb(0, 0, 0);
+  margin: 10px;
 }
 nav {
   text-decoration: none;
@@ -22,4 +24,10 @@ body {
   text-align: center;
   background-image: linear-gradient(to  bottom, rgb(78, 215, 241), rgb(111, 230, 252), rgb(168, 241, 255), rgb(255, 250, 141));
 
+}
+.wrapper{
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
 }
