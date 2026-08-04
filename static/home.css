@@ -7,7 +7,21 @@ h2 {
   font-size: 400%;
   text-align: center;
   color: rgb(0, 0, 0);
-  margin: 10px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  padding: 20px;
+  display: flex;
+  height: 80px;
+}
+p {
+  display: flex;
+  flex-direction: column;
+   
+  justify-content: center;
+  text-align: center;
+  height: 80px;
+  position: relative;
+  
 }
 nav {
   text-decoration: none;
@@ -30,4 +44,8 @@ body {
   display: flex;
   justify-content: center;
   text-align: center;
+}
+.texts {
+  display:flex;
+  flex-direction: column;
 }
