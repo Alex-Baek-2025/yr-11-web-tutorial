@@ -35,6 +35,7 @@ nav {
 }
 a {
   text-decoration: none;
+  color: rgb(109, 4, 109);
 }
 a:hover{
 background-color: rgb(137, 202, 255);

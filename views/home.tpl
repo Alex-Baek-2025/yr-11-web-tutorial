@@ -2,9 +2,9 @@
 
 <nav>
     <a href="/">Homepage</a>
-    <a href="/me">me</a>
-    <a href="/about">about</a>
-    <a href="/contact">contact</a>
+    <a href="/me">Me</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
 </nav>
 
 <head>

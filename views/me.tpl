@@ -1,20 +1,27 @@
 <html>
 
+<nav>
+    <a href="/">Homepage</a>
+    <a href="/me">Me</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+</nav>
+
 <head>
-    <link href="/static/home.css" rel="stylesheet">
-    <h1>This is me</h1>
+    <link href="/static/me.css" rel="stylesheet">
+    <h1>Me</h1>
 </head>
 <body>
 
-<nav>
-    <a href="/">Homepage</a>
-    <a href="/me">me</a>
-    <a href="/about">about</a>
-    <a href="/contact">contact</a>
-</nav>
-
 <main>
-<p>This is me</p>
+
+<div class="wrapper">
+<img src="/static/me.png" alt="Alex">
+<div class="texts">
+<h2> This is me </h2>
+<p>I'm a chill year 11 doing my stuff in SHC</p>
+</div>
+</div>
 </main>
 
 </body> 
